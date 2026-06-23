@@ -1,0 +1,29 @@
+# CampusIQ ML Service - Dependencies
+# ====================================
+
+# Web Framework
+fastapi==0.110.0
+uvicorn==0.27.1
+python-multipart==0.0.9
+
+# ML / NLP Models
+sentence-transformers==2.5.1
+transformers==4.38.2
+torch==2.2.1
+spacy==3.7.4
+scikit-learn==1.4.1
+
+# Vector Search
+faiss-cpu==1.8.0
+
+# PDF Processing
+pdfplumber==0.11.0
+PyPDF2==3.0.1
+
+# Data / Utilities
+numpy==1.26.4
+pydantic==2.6.3
+python-dotenv==1.0.1
+
+# spaCy model (install separately)
+# python -m spacy download en_core_web_sm
